@@ -1,0 +1,54 @@
+{
+  "$comment": "What each engagement actually means, as a reading aid for the user's own numbers. It assigns no platform weights and predicts nothing.",
+  "version": "1.0.0",
+  "principle": "Compare your rows to each other. A lever is only 'weak' against your own other levers, on your own videos, with enough rows to say so.",
+  "levers": {
+    "watch": {
+      "signal": "views, and average watch time where your analytics show it",
+      "means": "The hook and first frame earned a start; watch time says whether the middle held.",
+      "next_lever_if_weak": "Hook and pacing, before topic."
+    },
+    "like": {
+      "signal": "likes per view",
+      "means": "A cheap nod. Useful as a floor, weak as a goal.",
+      "next_lever_if_weak": "Usually nothing. Do not optimize for the cheapest signal."
+    },
+    "comment": {
+      "signal": "comments per view",
+      "means": "The video gave viewers something to say: a question, a disagreement, a gap.",
+      "next_lever_if_weak": "A point of view worth arguing with, and one clear question."
+    },
+    "share": {
+      "signal": "shares per view",
+      "means": "A viewer sent it to one specific person. The strongest 'this is about us' signal you can see.",
+      "next_lever_if_weak": "Name the person it is for, inside the video."
+    },
+    "save": {
+      "signal": "saves per view",
+      "means": "The viewer expects to need it again: steps, numbers, a checklist.",
+      "next_lever_if_weak": "Make the useful part list-shaped and say the steps on screen."
+    },
+    "follow": {
+      "signal": "follows per view, where shown",
+      "means": "The viewer bought the series, not the video.",
+      "next_lever_if_weak": "A named series and a profile that keeps the promise."
+    },
+    "profile_visit": {
+      "signal": "profile views per view, where shown",
+      "means": "Curiosity about the account behind the video.",
+      "next_lever_if_weak": "Cover frames and pinned videos that answer 'what is this account'."
+    }
+  },
+  "sample_rules": [
+    "Under five rows, describe; do not conclude.",
+    "A format needs at least three rows before it can 'win' against another format.",
+    "Correlation between hook score and engagement on your rows is a hint about your hooks, not a law.",
+    "One outlier video is a story, not a strategy. Check what it shares with the next best."
+  ],
+  "reading_order": [
+    "weakest lever",
+    "format medians",
+    "hook score correlation",
+    "the one next video this suggests"
+  ]
+}

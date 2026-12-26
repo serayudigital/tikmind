@@ -1,0 +1,111 @@
+{
+  "$comment": "Hook patterns by surface and by the kind of curiosity they open. A decision aid, not a formula book. Use it to work out WHICH kind of hook the video needs, then write it in the user's own words. tools/hookscore.py measures the result; this file says what to reach for.",
+  "version": "1.0.0",
+  "principle": "A hook is not a headline. It is the first thing the viewer can act on: stay, or swipe. On TikTok the spoken hook, the on-screen hook and the first frame fire at the same time, and they are three different sentences.",
+  "by_surface": {
+    "spoken": {
+      "window": "5-12 words, about two seconds",
+      "note": "Said, not read. It has to survive being said out loud by someone who is not a professional voice actor.",
+      "reach_for": [
+        "contradiction",
+        "cost",
+        "confession",
+        "negative-command"
+      ]
+    },
+    "on_screen": {
+      "window": "six words or fewer per card",
+      "note": "Read before it is heard. Shorter and blunter than the spoken line, never a copy of it.",
+      "reach_for": [
+        "number",
+        "before-and-after",
+        "question",
+        "gap"
+      ]
+    },
+    "first_frame": {
+      "window": "one frame, understood in under a second",
+      "note": "Motion already happening, the product already in hand, the result already visible. A static talking head wastes the frame.",
+      "reach_for": [
+        "demonstration",
+        "result-first",
+        "tension"
+      ]
+    },
+    "caption_first_line": {
+      "window": "the first line a viewer reads under the video",
+      "note": "Carries the search words and, when the video holds the hook, the ask. Not a repeat of the spoken hook.",
+      "reach_for": [
+        "search-terms",
+        "question",
+        "cost"
+      ]
+    },
+    "live_opening": {
+      "window": "the first sentence a joining viewer hears, repeated as people arrive",
+      "note": "LIVE viewers join mid-stream. The opening line is a loop: what this is, who it is for, what happens next.",
+      "reach_for": [
+        "promise",
+        "question",
+        "demonstration"
+      ]
+    },
+    "photo_cover": {
+      "window": "one image plus one line",
+      "note": "The cover is a hook. If it gives the whole point away, the swipe to slide two never happens.",
+      "reach_for": [
+        "number",
+        "gap",
+        "before-and-after"
+      ]
+    }
+  },
+  "curiosity_types": {
+    "gap": {
+      "what_it_does": "Names something is missing without saying what.",
+      "example": "Nobody tells you this about your first 30 videos",
+      "risk": "The gap must close inside the video. An open loop that never closes is bait."
+    },
+    "contradiction": {
+      "what_it_does": "States something the viewer believes is false.",
+      "example": "Your first 30 videos are supposed to flop",
+      "risk": "It has to be true, or the video spends its credibility in two seconds."
+    },
+    "cost": {
+      "what_it_does": "Puts a price on the mistake.",
+      "example": "Two years of billing for formatting",
+      "risk": "The number must be the user's own. Never a plausible placeholder."
+    },
+    "confession": {
+      "what_it_does": "Admits something the viewer would not admit.",
+      "example": "I billed four hours a week for formatting",
+      "risk": "A confession without a lesson is a diary entry, not a video."
+    },
+    "number": {
+      "what_it_does": "Puts a specific figure where a vague one would go.",
+      "example": "5 hours became 20 minutes",
+      "risk": "The number has to be real. An invented round number is the most common fabrication in this pack."
+    },
+    "question": {
+      "what_it_does": "Asks something the viewer wants answered about themselves.",
+      "example": "Why does your hook die at second two?",
+      "risk": "The video must answer it, not ask three more questions."
+    },
+    "negative_command": {
+      "what_it_does": "Tells the viewer to stop doing the thing they are doing.",
+      "example": "Stop opening with your name",
+      "risk": "Only works when the stopped thing is common and the replacement follows immediately."
+    },
+    "demonstration": {
+      "what_it_does": "Shows the result before explaining it.",
+      "example": "Watch this caption fix itself",
+      "risk": "The demonstration must be real and repeatable by the viewer, not staged."
+    }
+  },
+  "checks": [
+    "Spoken, on-screen and first frame written separately.",
+    "No greeting, no name, no 'in this video'.",
+    "The promise is delivered inside the video.",
+    "A stranger in the niche could not say this line unchanged."
+  ]
+}

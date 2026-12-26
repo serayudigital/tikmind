@@ -1,0 +1,44 @@
+{
+  "$comment": "What a trend is and how it decays, for trends the user collected by hand. No scraping, no trend database, no claim about what the platform is pushing.",
+  "version": "1.0.0",
+  "principle": "A trend is borrowed attention with a decay date. The question is never 'is it trending' but 'does it still have room for my version, in my pillar, before it decays'.",
+  "trend_types": {
+    "sound": {
+      "what_it_is": "A song or audio clip many videos share.",
+      "decays": "Fast once every niche has used it; the sound page shows the crowding.",
+      "fit_test": "Does the sound's mood match the pillar, or are you renting a costume?"
+    },
+    "format": {
+      "what_it_is": "A repeatable structure: a transition, a list shape, a camera move.",
+      "decays": "Slower than a sound; formats become grammar.",
+      "fit_test": "Can the format carry your one true thing without bending it?"
+    },
+    "topic": {
+      "what_it_is": "A question or event many accounts are answering at once.",
+      "decays": "With the news cycle; late answers read as copies.",
+      "fit_test": "Do you have proof or experience the early answers lacked?"
+    },
+    "challenge": {
+      "what_it_is": "A named participation prompt, often with a hashtag.",
+      "decays": "When participation becomes the content.",
+      "fit_test": "Would your audience thank you for joining, or scroll past the logo?"
+    },
+    "meme": {
+      "what_it_is": "A joke structure the audience already knows.",
+      "decays": "Fastest of all; the second wave is the joke about the joke.",
+      "fit_test": "Is it funny in your voice, or only recognizable?"
+    }
+  },
+  "signals_to_collect": [
+    "How many videos in your niche used it this week, counted by you.",
+    "Whether accounts your size, not only large ones, are using it.",
+    "Whether the comments still ask questions or only tag friends.",
+    "Whether your pillar fit is natural or forced."
+  ],
+  "ranking": "tools/trend_analyzer.py ranks collected trends on crowding, freshness, momentum and pillar fit, and names the weakest component of each. It compares your rows to each other; it has no external benchmark.",
+  "refusals": [
+    "No scraping trend pages or sound pages.",
+    "No claim that a trend will perform. Fit and timing are judgments, labeled as such.",
+    "No trend that requires a prohibited claim to join."
+  ]
+}

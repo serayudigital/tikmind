@@ -1,0 +1,302 @@
+{
+  "version": "1.0",
+  "note": "26 hook formulas for TikTok. A video has three hooks at once: the first spoken line, the first on-screen card, and the first frame. They are not the same sentence. Every formula carries a template, a filled example, the on-screen version, what it is for, the way it usually gets ruined, and a match regex so tools/swipe.py can name a hook found in the wild. Walk them in classify_order, most specific first, case-insensitive.",
+  "rules": [
+    "Write spoken, on-screen and first frame separately. On screen is shorter and blunter, six words or fewer.",
+    "No greeting, no name, no setup. Start at second six.",
+    "Say the number. 'A lot' is not a number.",
+    "The first frame is a hook: motion, product, or result already visible.",
+    "If the hook would work for anyone else in the niche, put the thing only you can say in it.",
+    "A hook promises something. Deliver it inside the video."
+  ],
+  "classify_order": [
+    "Cost Confession",
+    "Negative Command",
+    "Number List",
+    "Contradiction",
+    "Confession",
+    "Gap",
+    "Question Hook",
+    "Before After",
+    "Mistake Named",
+    "Timetable",
+    "Demonstration",
+    "Callout",
+    "Myth Bust",
+    "Receipt",
+    "Comparison",
+    "Secret Step",
+    "Warning",
+    "Result First",
+    "Audience Mirror",
+    "Price Reveal",
+    "Part Promise",
+    "Live Invite",
+    "Comment Reply",
+    "Unpopular Rule",
+    "Tiny Fix",
+    "Story Cold Open"
+  ],
+  "hooks": [
+    {
+      "id": 1,
+      "name": "Cost Confession",
+      "template": "{Specific amount} is what {one mistake} cost me.",
+      "example": "$18,000 is what one missing clause cost me.",
+      "on_screen": "$18,000 MISTAKE",
+      "best_for": "Trust, fast. People finish videos where you are the one who looks bad.",
+      "trap": "A fake cost. 'It cost me my peace' is not a number.",
+      "match": "cost (?:me|us)\\b|lost\\b[^.!?]{0,20}\\$"
+    },
+    {
+      "id": 2,
+      "name": "Negative Command",
+      "template": "Stop {common habit} before {consequence}.",
+      "example": "Stop opening with your name before the hook dies.",
+      "on_screen": "STOP THE GREETING",
+      "best_for": "Instant relevance for anyone doing the habit.",
+      "trap": "Stopping something nobody does, or no replacement after.",
+      "match": "^stop\\b"
+    },
+    {
+      "id": 3,
+      "name": "Number List",
+      "template": "{Number} {things} that {outcome}, number {n} is the one nobody does.",
+      "example": "3 caption fixes, number 2 is the one nobody does.",
+      "on_screen": "3 FIXES",
+      "best_for": "A countable promise with a reason to stay.",
+      "trap": "A list where every item is the same item reworded.",
+      "match": "^\\d+\\s+\\w+"
+    },
+    {
+      "id": 4,
+      "name": "Contradiction",
+      "template": "{Believed thing} is supposed to {fail}.",
+      "example": "Your first 30 videos are supposed to flop.",
+      "on_screen": "SUPPOSED TO FLOP",
+      "best_for": "It argues with the viewer in second one.",
+      "trap": "A contradiction that is not true.",
+      "match": "supposed to\\b|actually\\b.*\\bnot\\b"
+    },
+    {
+      "id": 5,
+      "name": "Confession",
+      "template": "I {did the embarrassing thing} for {time}.",
+      "example": "I billed four hours a week for formatting.",
+      "on_screen": "4 HOURS A WEEK",
+      "best_for": "Specific shame reads as honesty.",
+      "trap": "Confession with no lesson after it.",
+      "match": "^i (?:used to|spent|wasted|billed|lost)\\b"
+    },
+    {
+      "id": 6,
+      "name": "Gap",
+      "template": "Nobody tells you this about {topic}.",
+      "example": "Nobody tells you this about your first 30 videos.",
+      "on_screen": "NOBODY TELLS YOU",
+      "best_for": "Names a missing piece.",
+      "trap": "Never closing the gap.",
+      "match": "nobody (?:tells|talks|warns)\\b"
+    },
+    {
+      "id": 7,
+      "name": "Question Hook",
+      "template": "Why does your {thing} {fail} at {moment}?",
+      "example": "Why does your hook die at second two?",
+      "on_screen": "WHY SECOND TWO?",
+      "best_for": "The viewer answers about themselves.",
+      "trap": "Asking, then not answering.",
+      "match": "^why does\\b|^why do\\b"
+    },
+    {
+      "id": 8,
+      "name": "Before After",
+      "template": "{Before state} became {after state} when I {change}.",
+      "example": "5 hours became 20 minutes when I cut the greeting.",
+      "on_screen": "5H TO 20 MIN",
+      "best_for": "Result first, method second.",
+      "trap": "An after state you cannot show.",
+      "match": "became\\b|went from\\b"
+    },
+    {
+      "id": 9,
+      "name": "Mistake Named",
+      "template": "The {mistake} killing your {thing} is not {obvious suspect}.",
+      "example": "The mistake killing your retention is not your topic.",
+      "on_screen": "NOT YOUR TOPIC",
+      "best_for": "Redirects blame to something fixable.",
+      "trap": "Naming a mistake you then do not fix.",
+      "match": "mistake\\b.*\\bnot\\b|killing your\\b"
+    },
+    {
+      "id": 10,
+      "name": "Timetable",
+      "template": "Your first {number} {things} should {uncomfortable truth}.",
+      "example": "Your first 30 videos should flop.",
+      "on_screen": "FIRST 30 FLOP",
+      "best_for": "Specific schedule, screenshot-able.",
+      "trap": "A timetable invented for the hook.",
+      "match": "first \\d+\\b"
+    },
+    {
+      "id": 11,
+      "name": "Demonstration",
+      "template": "Watch {thing} {change} in {time}.",
+      "example": "Watch this caption fix itself in ten seconds.",
+      "on_screen": "WATCH IT FIX",
+      "best_for": "Proof before explanation.",
+      "trap": "A staged demo viewers cannot repeat.",
+      "match": "^watch\\b"
+    },
+    {
+      "id": 12,
+      "name": "Callout",
+      "template": "If you {situation}, this {thing} is costing you {cost}.",
+      "example": "If you post daily, this greeting is costing you viewers.",
+      "on_screen": "POSTING DAILY?",
+      "best_for": "Names one viewer precisely.",
+      "trap": "A callout so wide it names everyone.",
+      "match": "^if you\\b"
+    },
+    {
+      "id": 13,
+      "name": "Myth Bust",
+      "template": "{Popular advice} is wrong for {audience}.",
+      "example": "Post every day is wrong advice for beginners.",
+      "on_screen": "WRONG ADVICE",
+      "best_for": "Borrows the advice's fame to argue.",
+      "trap": "Busting a myth nobody holds.",
+      "match": "is wrong\\b|myth\\b"
+    },
+    {
+      "id": 14,
+      "name": "Receipt",
+      "template": "This {document or number} is why {decision}.",
+      "example": "This invoice is why I changed my prices.",
+      "on_screen": "THE INVOICE",
+      "best_for": "Evidence as the opening frame.",
+      "trap": "A receipt that is not yours to show.",
+      "match": "^this (?:invoice|receipt|number|screenshot)\\b"
+    },
+    {
+      "id": 15,
+      "name": "Comparison",
+      "template": "{Option A} versus {option B} for {job}. One wins on {criterion}.",
+      "example": "Captions versus voiceover for teaching. One wins on saves.",
+      "on_screen": "VS: TEACHING",
+      "best_for": "A decision viewers already face.",
+      "trap": "A comparison rigged for your product.",
+      "match": "\\bversus\\b|\\bvs\\.?\\b"
+    },
+    {
+      "id": 16,
+      "name": "Secret Step",
+      "template": "The step everyone skips in {process} is {step}.",
+      "example": "The step everyone skips in scripting is the last line.",
+      "on_screen": "SKIPPED STEP",
+      "best_for": "Process knowledge with a gap.",
+      "trap": "A step that is not actually skipped.",
+      "match": "everyone skips\\b|step .* skips\\b"
+    },
+    {
+      "id": 17,
+      "name": "Warning",
+      "template": "Do not {action} until you {check}.",
+      "example": "Do not post the series until you check episode one.",
+      "on_screen": "CHECK EPISODE 1",
+      "best_for": "Protects the viewer, earns the stay.",
+      "trap": "Warning about a trivial risk.",
+      "match": "^do not\\b|^don't\\b"
+    },
+    {
+      "id": 18,
+      "name": "Result First",
+      "template": "{Result} in {time}. Here is the {part} that mattered.",
+      "example": "20 minutes saved daily. Here is the cut that mattered.",
+      "on_screen": "20 MIN SAVED",
+      "best_for": "Outcome before method.",
+      "trap": "A result without the method after.",
+      "match": "here is the\\b|here's the\\b"
+    },
+    {
+      "id": 19,
+      "name": "Audience Mirror",
+      "template": "You are not {label}. You are {truer label}.",
+      "example": "You are not inconsistent. You are unscripted.",
+      "on_screen": "NOT INCONSISTENT",
+      "best_for": "Reframes the viewer's self-story.",
+      "trap": "Flattery with no evidence.",
+      "match": "you are not\\b|you're not\\b"
+    },
+    {
+      "id": 20,
+      "name": "Price Reveal",
+      "template": "This {thing} costs {price}. Here is what it replaces.",
+      "example": "This template costs $19. Here is what it replaces.",
+      "on_screen": "$19 REPLACES?",
+      "best_for": "Price honesty as the hook.",
+      "trap": "Hiding the price until the end anyway.",
+      "match": "costs \\$|price is\\b"
+    },
+    {
+      "id": 21,
+      "name": "Part Promise",
+      "template": "Part {n}: {the piece this episode delivers}.",
+      "example": "Part 3: the last line that loops the video.",
+      "on_screen": "PART 3: THE LOOP",
+      "best_for": "Series viewers get orientation instantly.",
+      "trap": "Part numbers on videos that stand alone fine.",
+      "match": "^part \\d+\\b"
+    },
+    {
+      "id": 22,
+      "name": "Live Invite",
+      "template": "I am fixing {thing} live. Bring your {example}.",
+      "example": "I am fixing hooks live. Bring your first line.",
+      "on_screen": "LIVE: HOOK FIXES",
+      "best_for": "A reason to join now, not later.",
+      "trap": "A LIVE with no stated activity.",
+      "match": "\\blive\\b.*\\bbring\\b"
+    },
+    {
+      "id": 23,
+      "name": "Comment Reply",
+      "template": "You asked {question}. Here is the honest answer.",
+      "example": "You asked why saves beat likes. Honest answer inside.",
+      "on_screen": "YOU ASKED",
+      "best_for": "The audience wrote the hook for you.",
+      "trap": "Answering a question nobody asked.",
+      "match": "^you asked\\b"
+    },
+    {
+      "id": 24,
+      "name": "Unpopular Rule",
+      "template": "My rule: {rule}. It costs me {cost} and I keep it.",
+      "example": "My rule: no greeting. It costs me comfort and I keep it.",
+      "on_screen": "MY RULE",
+      "best_for": "A position with a price attached.",
+      "trap": "A rule you do not actually follow.",
+      "match": "^my rule\\b"
+    },
+    {
+      "id": 25,
+      "name": "Tiny Fix",
+      "template": "Change {one word or line} and {effect}.",
+      "example": "Change your first line and keep the second.",
+      "on_screen": "ONE LINE FIX",
+      "best_for": "Small effort, clear effect.",
+      "trap": "Promising an effect you cannot show.",
+      "match": "^change\\b.*\\band\\b"
+    },
+    {
+      "id": 26,
+      "name": "Story Cold Open",
+      "template": "{Specific moment}. That is when I knew {lesson}.",
+      "example": "The client read my invoice out loud. That is when I knew.",
+      "on_screen": "READ IT OUT LOUD",
+      "best_for": "A scene, not a summary.",
+      "trap": "A story with no lesson at the end.",
+      "match": "that is when i knew\\b|that's when\\b"
+    }
+  ]
+}

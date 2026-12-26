@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Eleven items. Score each honestly; a generous score helps nobody. The weighting is deliberate: the name field, the first bio line and the pinned videos are worth more than decoration, because they are what a stranger arriving from one video processes before deciding to follow.",
+  "items": [
+    {
+      "id": "name_field",
+      "points": 12,
+      "full_marks": "The name field carries the name plus what they do in words people search: 'Dana Ruiz | Proposal templates'.",
+      "common_fail": "Just a name, or a name with an emoji."
+    },
+    {
+      "id": "bio_first_line",
+      "points": 12,
+      "full_marks": "Line one names who this is for and what changes for them, in their words.",
+      "common_fail": "A job title, or three adjectives separated by bars."
+    },
+    {
+      "id": "bio_offer",
+      "points": 8,
+      "full_marks": "The rest of the bio carries one proof or one specific offer, as sentences.",
+      "common_fail": "Keyword soup, or blank space."
+    },
+    {
+      "id": "pinned_videos",
+      "points": 10,
+      "full_marks": "Pinned videos do three different jobs: start here, best proof, current series or offer.",
+      "common_fail": "Nothing pinned, or three copies of the same job."
+    },
+    {
+      "id": "cover_grid",
+      "points": 10,
+      "full_marks": "Cover frames read as one account: face or product plus a few words, consistent style.",
+      "common_fail": "Nine covers that look like nine accounts."
+    },
+    {
+      "id": "series_playlist",
+      "points": 8,
+      "full_marks": "A named series or playlist a new viewer can binge in order.",
+      "common_fail": "Loose videos with part numbers and no grouping."
+    },
+    {
+      "id": "first_frame",
+      "points": 10,
+      "full_marks": "Recent videos open on motion, product or result, with a readable hook card.",
+      "common_fail": "Static talking head, greeting, or blank first frame."
+    },
+    {
+      "id": "caption_search",
+      "points": 8,
+      "full_marks": "Captions carry search words as plain language in the first line.",
+      "common_fail": "Hashtag walls with no sentence."
+    },
+    {
+      "id": "comment_presence",
+      "points": 8,
+      "full_marks": "The creator answers comments and pins a useful one; questions become videos.",
+      "common_fail": "Comments unanswered, or only emoji replies."
+    },
+    {
+      "id": "path_to_offer",
+      "points": 8,
+      "full_marks": "One clear path from profile to the offer: link, Shop, LIVE schedule, or DM keyword.",
+      "common_fail": "Three competing paths, or none."
+    },
+    {
+      "id": "consistency",
+      "points": 6,
+      "full_marks": "Recent videos serve the stated pillars in the stated voice.",
+      "common_fail": "Topic and voice change every video."
+    }
+  ]
+}

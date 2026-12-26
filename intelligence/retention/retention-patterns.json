@@ -1,0 +1,71 @@
+{
+  "$comment": "Retention devices, and what kills each one. Nobody outside the platform can measure your retention graph for you, so everything here is a check you can run on the draft, not a prediction of the graph.",
+  "version": "1.0.0",
+  "principle": "People leave at the first moment the next three seconds become predictable. Retention work is making the next three seconds not predictable, without lying about what is coming.",
+  "devices": {
+    "open_loop": {
+      "what_it_is": "Something is named early and resolved near the end.",
+      "check": "Point at the sentence where the loop closes. If you cannot, the video is baiting.",
+      "kills_it": [
+        "resolving it in the first five seconds",
+        "resolving it twice",
+        "never resolving it"
+      ]
+    },
+    "pattern_interrupt": {
+      "what_it_is": "Something changes that the viewer did not expect: a cut, a prop, a number on screen, a volume drop, a new angle.",
+      "check": "Count the changes with tools/beats.py. A long static stretch is where the swipe starts.",
+      "kills_it": [
+        "interrupting every second, which reads as nervous",
+        "one change at the start, then nothing"
+      ]
+    },
+    "information_density": {
+      "what_it_is": "Every beat carries something the previous beat did not.",
+      "check": "Delete a beat on paper. If nothing is lost, delete it in the edit.",
+      "kills_it": [
+        "restating the hook",
+        "setup before the point",
+        "two beats saying one thing more politely"
+      ]
+    },
+    "concrete_turn": {
+      "what_it_is": "The moment the general becomes specific: a clause number, a price, a screenshot, a name.",
+      "check": "Is there a moment where the abstract drops away?",
+      "kills_it": [
+        "the turn living only in the caption",
+        "a turn with nothing after it"
+      ]
+    },
+    "payoff": {
+      "what_it_is": "The thing the hook promised, delivered in the form promised.",
+      "check": "Does the last stretch deliver the hook's promise, visibly?",
+      "kills_it": [
+        "a teaser ending",
+        "a recap instead of a payoff",
+        "ending on a question"
+      ]
+    },
+    "loop": {
+      "what_it_is": "The last line echoes the first, so a rewatch feels seamless.",
+      "check": "Read the first line and the last line back to back. Do they join?",
+      "kills_it": [
+        "a goodbye",
+        "a summary",
+        "asking for a follow over the join"
+      ]
+    },
+    "series_thread": {
+      "what_it_is": "One named thread left for the next episode, after this episode paid off.",
+      "check": "Is this episode complete on its own, with the thread as a bonus?",
+      "kills_it": [
+        "withholding this episode's payoff to force part two",
+        "a part two that was never planned"
+      ]
+    }
+  },
+  "beat_rules": {
+    "max_beat_seconds": 4,
+    "note": "A beat longer than four seconds caps the retention score at 60 in dimensions.json. It is a writing rule from this pack, not a platform rule."
+  }
+}

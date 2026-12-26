@@ -1,0 +1,44 @@
+{
+  "$comment": "Where the searchable words go on TikTok. Search here means a viewer typing words into the app, not a web search engine. No weights are claimed; nobody outside the platform knows them.",
+  "version": "1.0.0",
+  "principle": "Write the words the viewer would type, in the places a viewer reads: the caption's first line, the on-screen text, and the spoken script. Hashtags label the video; they do not carry the search terms alone.",
+  "placements": [
+    {
+      "place": "caption_first_line",
+      "rule": "The search phrase appears as plain language in the first line.",
+      "why": "It is read first and indexed as text."
+    },
+    {
+      "place": "on_screen_text",
+      "rule": "The hook card may carry the topic words; later cards carry the steps.",
+      "why": "On-screen text is read with sound off and names the topic at a glance."
+    },
+    {
+      "place": "spoken_script",
+      "rule": "Say the topic words out loud once, naturally.",
+      "why": "Captions and transcripts start from the audio."
+    },
+    {
+      "place": "hashtags",
+      "rule": "A few specific labels: topic, audience, series name. No wall of generic tags.",
+      "why": "Labels describe; stuffing describes nothing and caps the search score."
+    },
+    {
+      "place": "profile_and_playlist",
+      "rule": "Profile name line and playlist titles use the same vocabulary as the videos.",
+      "why": "A viewer who arrives from search checks whether the account is about their problem."
+    }
+  ],
+  "keyword_rules": [
+    "Take keywords from audience.md: the viewer's words, not industry words.",
+    "One primary phrase per video, matching the one idea of the video.",
+    "If the phrase cannot be said out loud naturally, it is the wrong phrase.",
+    "Never list keywords the video does not answer. That is bait in text form."
+  ],
+  "checks": [
+    "Primary phrase present in caption text, not only in hashtags.",
+    "Phrase appears early in the caption.",
+    "Caption still reads as a sentence a person would write.",
+    "Hashtag count stays a label set, not a paragraph."
+  ]
+}

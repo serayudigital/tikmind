@@ -1,0 +1,24 @@
+{
+  "name": "tikmind",
+  "description": "TikTok intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension content scoring, hook and retention checks for short video, caption linting, and a quality control pipeline that runs before anything ships.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "homepage": "https://github.com/serayudigital/tikmind",
+  "repository": "https://github.com/serayudigital/tikmind",
+  "license": "MIT",
+  "keywords": [
+    "tiktok",
+    "short-video",
+    "hooks",
+    "retention",
+    "captions",
+    "content",
+    "scoring",
+    "brand",
+    "social",
+    "marketing"
+  ]
+}
